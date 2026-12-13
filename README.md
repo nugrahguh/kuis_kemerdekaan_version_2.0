@@ -1,4 +1,4 @@
-# Kuis Kemerdekaan NuGraH Python Versi 2.0#
+# Kuis Kemerdekaan NuGraH Python Versi 2.0 #
 
 ## INFORMASI PROJECT
 
